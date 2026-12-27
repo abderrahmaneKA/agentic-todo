@@ -1,0 +1,24 @@
+{
+  "name": "agentic-todo",
+  "version": "1.0.0",
+  "description": "Agentic todo app",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abderrahmaneKA/agentic-todo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/abderrahmaneKA/agentic-todo/issues"
+  },
+  "homepage": "https://github.com/abderrahmaneKA/agentic-todo#readme"
+}
