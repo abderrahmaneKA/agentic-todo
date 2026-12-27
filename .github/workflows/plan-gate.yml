@@ -1,0 +1,24 @@
+name: Plan Gate
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  require-plan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check the PR body has a plan
+        env:
+          BODY: ${{ github.event.pull_request.body }}
+        run: |
+          for section in "## Plan" "## Success criteria" "## Risks and rollback"; do
+            if ! grep -qF "$section" <<< "$BODY"; then
+              echo "::error::Missing section: $section"
+              exit 1
+            fi
+          done
+          echo "Plan found."
