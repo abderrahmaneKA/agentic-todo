@@ -1,2 +1,3 @@
 # agentic-todo
-Agentic todo app
+Agentic todo app plan fail
+ 
